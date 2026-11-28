@@ -42,7 +42,7 @@ export default function StartScreen() {
   if (!hydrated || profile) {
     return (
       <Screen style={styles.loading}>
-        <Pill label="PADHLE BHAI" tone="lime" />
+        <Pill label="PADHLE MITTAR" tone="lime" />
         <Text style={styles.loadingTitle}>Setting up your desk…</Text>
       </Screen>
     );

@@ -548,12 +548,12 @@ export const principles = [
 
 export const faqs = [
   {
-    q: "Is PADHLE BHAI actually free?",
+    q: "Is PADHLE MITTAR actually free?",
     a: "Yes. The core loop — Today's 3, the Mistake Bank, drills and notes — is free. We keep the lights on with clearly labelled partner links outside practice sessions. No behavioural ad targeting, and no ads inside a question.",
   },
   {
     q: "Is this affiliated with JEE, NEET or CBSE?",
-    a: "No. PADHLE BHAI is an independent study tool. Exam names are used only to describe what you're preparing for. Always verify dates, eligibility and syllabus with the official conducting body.",
+    a: "No. PADHLE MITTAR is an independent study tool. Exam names are used only to describe what you're preparing for. Always verify dates, eligibility and syllabus with the official conducting body.",
   },
   {
     q: "Where do the questions come from?",

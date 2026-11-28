@@ -86,7 +86,7 @@ export default function LibraryScreen() {
         {tab === "Packs" ? (
           <Card>
             <SectionTitle title="Study pack PDFs" action={<Pill label="Official / in-house" tone="lime" />} />
-            <Text style={styles.help}>These open the PDFs hosted on the PADHLE BHAI site. Source notes are in the manifest beside the files.</Text>
+            <Text style={styles.help}>These open the PDFs hosted on the PADHLE MITTAR site. Source notes are in the manifest beside the files.</Text>
             <View style={styles.packs}>
               {packs.map((pack, index) => (
                 <Pressable

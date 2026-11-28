@@ -43,6 +43,7 @@ function difficultyBias(targetPercentile?: string) {
       return { easy: 1.2, medium: 1, hard: 0.9 };
     default:
       return { easy: 1, medium: 1, hard: 1 };
+  }
 }
 
 function weightFor(
@@ -91,8 +92,7 @@ function pickWithoutReplacement(
       if (target <= 0) {
         chosen = index;
         break;
-}
-
+      }
     }
     picked.push(remaining[chosen]);
     remaining.splice(chosen, 1);
