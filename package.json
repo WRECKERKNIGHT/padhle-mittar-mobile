@@ -1,5 +1,6 @@
 {
   "name": "padhle-mittar-mobile",
+  "icon": "assets/icon.png",
   "version": "2.0.0",
   "main": "expo-router/entry",
   "dependencies": {

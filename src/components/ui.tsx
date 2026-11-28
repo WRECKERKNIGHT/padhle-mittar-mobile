@@ -1,7 +1,7 @@
 import Ionicons from "@expo/vector-icons/Ionicons";
 import * as Haptics from "expo-haptics";
 import type { ComponentProps, ReactNode } from "react";
-import { Pressable, StyleSheet, Text, View, type StyleProp, type ViewStyle } from "react-native";
+import { Image, Pressable, StyleSheet, Text, View, type StyleProp, type ViewStyle } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { colors, radius, spacing } from "@/theme";
 
@@ -28,6 +28,7 @@ export function AppHeader({
 }) {
   return (
     <View style={styles.header}>
+      <Image source={require("../../assets/app-logo.png")} style={styles.headerLogo} />
       <View style={styles.headerCopy}>
         {eyebrow ? <Text style={styles.eyebrow}>{eyebrow}</Text> : null}
         <Text style={styles.title}>{title}</Text>
@@ -197,10 +198,15 @@ const styles = StyleSheet.create({
   },
   header: {
     flexDirection: "row",
-    alignItems: "flex-end",
+    alignItems: "center",
     justifyContent: "space-between",
     gap: spacing.md,
     marginBottom: spacing.lg,
+  },
+  headerLogo: {
+    width: 34,
+    height: 34,
+    borderRadius: 10,
   },
   headerCopy: {
     flex: 1,
