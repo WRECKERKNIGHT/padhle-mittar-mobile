@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b0b0c" />
+    <title>PADHLE MITTAR — Connection check</title>
+    <style>
+      :root { color-scheme: dark; }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; min-height: 100%; background: #0b0b0c; color: #f2ede4; font-family: ui-sans-serif, system-ui, sans-serif; }
+      body { display: grid; place-items: center; padding: max(2rem, env(safe-area-inset-top)) 1.5rem max(2rem, env(safe-area-inset-bottom)); text-align: center; }
+      main { width: min(100%, 26rem); }
+      img { width: 5rem; height: 5rem; display: block; margin: 0 auto 1.25rem; border-radius: 1.5rem; }
+      h1 { margin: 0; font-size: clamp(1.5rem, 7vw, 2rem); letter-spacing: -0.035em; color: #d7ff3e; }
+      p { margin: 0.75rem 0 0; color: rgba(242, 237, 228, 0.6); line-height: 1.6; font-size: 0.95rem; }
+      button { margin-top: 1.5rem; min-height: 2.75rem; border: 0; border-radius: 999px; padding: 0 1.5rem; background: #d7ff3e; color: #0b0b0c; font-weight: 700; }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+    </style>
+  </head>
+  <body>
+    <main>
+      <img src="/icon.svg" alt="Padhle Mittar logo" />
+      <h1>Desk thoda door hai</h1>
+      <p>Internet check kar ke phir se try kar. Jaise hi connection aaya, wahi Padhle Mittar desk khul jayega.</p>
+      <button type="button" onclick="window.location.reload()">Try again</button>
+    </main>
+  </body>
+</html>
