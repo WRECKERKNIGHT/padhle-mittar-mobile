@@ -1,7 +1,7 @@
 {
   "name": "padhle-mittar-mobile",
   "icon": "public/icon-512.png",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "private": true,
   "scripts": {
     "sync": "cap sync android",
